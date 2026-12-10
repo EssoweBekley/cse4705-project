@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+cache/
+.vscode/
+.agents
+
+# Raw extracts exceed GitHub's regular file-size limit
+data/raw/
+
+# Ignore temporary files in data/out.
+data/out/*.tmp
+
+# Keep course submissions, guidelines local
+documents/

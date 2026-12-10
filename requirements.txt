@@ -1,0 +1,11 @@
+polars
+requests
+jupyter
+pandas
+pyarrow
+numpy
+geopandas
+scipy
+torch
+xgboost
+pytest
